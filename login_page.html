@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        .login-container
+        {
+            width: 20%;
+            margin-left: 40%;
+            margin-top: 10%;
+            border: solid black;
+            display: inline-block;
+            background-color: rgb(191, 244, 245);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            border-radius: 10px;
+        }
+
+        .header
+        {
+            margin: 5px;
+            padding: 3px;
+            text-align: center;
+        }
+
+        .login-form
+        {
+            padding: 5%;
+        }
+
+        .content
+        {
+            font-size: 20px;
+        }
+
+        input
+        {
+            margin-top: 2%;
+            width: 97%;
+            height: 26px;
+        }
+
+        input:focus
+        {
+            border: 2px solid teal;
+            outline: none;
+        }
+
+        button
+        {
+            height: 35px;
+            width: 70px;
+            font-size: medium;
+            background-color: rgb(219, 153, 137);
+        }
+
+        button:hover,
+        button:focus
+        {
+            background-color: rgb(255, 150, 130);
+            cursor: pointer;
+            outline: none;
+            box-shadow: 0 0 5px rgba(0,0,0,0.3);
+            transform: scale(1.05);
+            transition: all 0.2s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="login-container">
+        
+        <div class="header">
+            <h1>Login Page</h1><hr>
+        </div>
+
+        <div class="login-form">
+            <div class="content">
+                <label>Username: </label><br>
+                <input type="text" name="username" placeholder="Enter Username">
+            </div><br>
+
+            <div class="content">
+                <label>Password: </label><br>
+                <input type="password" name="password" placeholder="Enter Password">
+            </div>
+
+            <br><br>
+
+            <button type="submit" name="login">Login</button>
+        </div>
+    </div>
+</body>
+</html>

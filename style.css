@@ -1,0 +1,421 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:  #f8f5f2;
+}
+
+/* Navbar */
+
+nav
+{
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 80px;
+    background-image: url("/images/595812225749697081.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.nav
+{
+    display: flex;
+    align-items: center;
+}
+
+/* Logo */
+
+.logo
+{
+    flex: 1;
+}
+
+.logo h1
+{
+    font-size: 42px;
+    color: #1d3b35;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+/* Menu */
+
+.nav-items
+{
+    flex: 2;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-items ul{
+    display: flex;
+    gap: 45px;
+    list-style: none;
+}
+
+.nav-items ul li a{
+    text-decoration: none;
+    color: #222;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.nav-items ul li a:hover{
+    color: #1d3b35;
+}
+
+/* ICONS */
+
+.fevicons{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.fevicons ul{
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.fevicons ul li a{
+    color: #222;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.fevicons ul li a:hover{
+    color: #1d3b35;
+}
+
+/* HERO SECTION */
+
+.coverpage{
+    margin-top: 100px;
+    width: 45%;
+}
+
+/* SMALL TITLE */
+
+.coverpage h6:first-child{
+    color: #555;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* MAIN HEADINGS */
+
+.coverpage h2{
+    font-size: 50px;
+    line-height: 1.1;
+    color: #111;
+    font-family: Georgia, serif;
+}
+
+/* DESCRIPTION */
+
+.coverpage h6:nth-of-type(2),
+.coverpage h6:nth-of-type(3){
+    font-size: 18px;
+    color: #555;
+    margin-top: 18px;
+    font-weight: normal;
+}
+
+/* BUTTON */
+
+.btn{
+    margin-top: 35px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 40px;
+    background-color: #1d3b35;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn:hover{
+    background-color: #2c554d;
+}
+
+/* FEATURE CARDS */
+
+/* FEATURE CARDS */
+
+.cards-1{
+    display: flex;
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card i{
+    width: 60px;
+    height: 60px;
+    background-color: #efe8d8;
+    border-radius: 50%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 22px;
+    color: #1d3b35;
+
+    margin-bottom: 15px;
+}
+
+.card h3{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.card p{
+    font-size: 14px;
+    color: #666;
+}
+
+/* PRODUCT CARD */
+
+.mycard img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.cards-2{
+    position: absolute;
+    right: 100px;
+    bottom: 60px;
+}
+
+.mycard{
+    background-color: white;
+    width: 250px;
+    padding: 18px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+
+.mycard h3{
+    margin-top: 15px;
+    font-size: 22px;
+    color: #222;
+}
+
+.mycard p{
+    margin-top: 8px;
+    color: #555;
+    font-size: 18px;
+}
+
+.mycard .btn{
+    width: 100%;
+    margin-top: 18px;
+    justify-content: center;
+}
+
+/* CATEGORY SECTION */
+
+.category-section {
+    width: 94%;
+    margin: 10px auto 10px auto;
+    background-color: white;
+    padding: 45px 40px;
+    border-radius: 32px;
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.02);
+}
+
+.category-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.category-heading h2 {
+    font-size: 28px;
+    color: var(--text-dark);
+    font-family: var(--font-serif);
+    font-weight: 500;
+}
+
+.category-heading a {
+    text-decoration: none;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: gap 0.2s;
+}
+
+.category-heading a:hover {
+    gap: 12px;
+}
+
+.categories {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    gap: 15px;
+}
+
+.category {
+    text-align: center;
+    flex: 1;
+    cursor: pointer;
+}
+
+.category img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #f7f5f0;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.category:hover img {
+    transform: scale(1.06);
+}
+
+.category h3 {
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.category p {
+    margin-top: 4px;
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.sales-section
+{
+    background-image: url(/images/12\ Fashion\ Habits\ From\ Decades\ Past\ That\ Stylists\ Want\ You\ to\ Retire.jpeg);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 94%;
+    margin: 10px auto 10px auto;
+    background-color: white;
+    padding: 60px;
+    border-radius: 32px;
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.02);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+}
+
+.sales-content
+{
+    text-align: right;
+}
+
+
+.sales-section #p
+{
+    color: var(--text-muted);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.sales-section h2
+{
+    margin-top: 10px;
+    font-size: 28px;
+    color: var(--text-dark);
+    font-family: var(--font-serif);
+    font-weight: 500;
+}
+
+.sales-section p
+{
+    margin-top: 15px;
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.sales-section .btn
+{
+    margin-top: 25px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 40px;
+    background-color: #1d3b35;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sales-section .btn:hover
+{
+    background-color: #2c554d;
+}
+/* Circle card */
+.sales-cards
+{
+    width: 220px;
+    height: 220px;
+
+    border-radius: 50%;
+    background-color: #1d3b35;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.sales-cards h4
+{
+    font-size: 22px;
+    margin: 0;
+}
+
+.sales-cards h1
+{
+    font-size: 60px;
+    margin: 0;
+}
